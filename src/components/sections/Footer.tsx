@@ -258,7 +258,7 @@ export function Footer({ data }: FooterProps) {
           transition={{ duration: 0.8, delay: 0.3, ease: easeOut }}
           className="flex items-end justify-center overflow-hidden"
         >
-          <span className="font-logo text-[12vw] font-bold text-foreground leading-none tracking-tighter translate-y-[15%]">{data.brand.name}</span>
+          <span className="font-logo text-[10vw] font-bold text-foreground leading-none tracking-tighter translate-y-[15%]">{data.brand.name}</span>
         </motion.div>
       </div>
     </footer>
