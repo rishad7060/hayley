@@ -190,6 +190,9 @@ A refined blowdry with shine, movement, and a flawless finis.
 [21:23, 2/8/2026] Hayley Imran: There need to me the service menu that has a list of services then when the customer clicks on the service they can then read the description
 [21:24, 2/8/2026] Hayley Imran: I'll also do a brief decision for under the service name before selection
 
+
+
+
 [01:23, 2/10/2026] Hayley Imran: Lighting Services
 
 (Highlights · Balayage · Ombré · Babylights)
